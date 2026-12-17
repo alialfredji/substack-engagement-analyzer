@@ -66,7 +66,7 @@ function retryDelay(response: Response | null, attempt: number) {
   return exponential + Math.floor(Math.random() * 500)
 }
 
-// Shared by scans in this Node process. The mac13 Compose setup runs one app replica.
+// Shared by scans in this Node process. The Docker Compose setup runs one app replica.
 let globalNextStartAt = 0
 let globalCooldownUntil = 0
 let globalPaceTail = Promise.resolve()
